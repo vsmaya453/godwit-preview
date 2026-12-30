@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GODWIT GLOBAL — global visa assistance, translation, attestation, UAE government documentation and business setup in Dubai.">
+  <!-- Preview page: keeps search engines on the current home page. Remove this
+       line when this design replaces index.php. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#061a2e">
+  <title>GODWIT GLOBAL | Global Visa &amp; Documentation Services</title>
+
+  <!-- Archivo has a width axis, which the headline animation uses. Cairo and
+       Anek Malayalam carry the translations. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=Cairo:wght@400..700&family=Anek+Malayalam:wdth,wght@75..125,300..700&display=swap">
+
+  <link rel="stylesheet" href="css/home-new.css?v=1798647402">
+
+  <!-- Lets the styles hide things that animate in, only when scripts can run. -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head" id="head">
+  <div class="topbar"><div class="head-info wrap">
+    <span>Karama, Dubai, United Arab Emirates</span>
+    <a class="ltr" href="tel:+971505345538">+971 50 53 45 538</a>
+    <a href="mailto:godwitglobaldc@gmail.com">godwitglobaldc@gmail.com</a>
+  </div></div>
+  <div class="head-main wrap">
+    <a href="#home" class="brand" aria-label="Godwit Global home">
+      <img class="brand-mark" src="assets/logo-mark-light.webp" alt="" width="210" height="125">
+      <img class="brand-word" src="assets/logo-word-light.webp" alt="GODWIT GLOBAL" width="338" height="91">
+    </a>
+
+    <nav class="menu" id="menu" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#visas">Global Visas</a>
+      <a href="#services">Other Services</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+
+    <select id="language" aria-label="Website language">
+      <option value="en">English</option>
+      <option value="ar">العربية</option>
+      <option value="ur">اردو</option>
+      <option value="ml">മലയാളം</option>
+    </select>
+
+    <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+  </div>
+  <div class="head-progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+
+    <section class="hero" id="home">
+      <div class="stage" id="night" aria-hidden="true"><canvas></canvas><div class="tag"><b></b><span></span></div></div>
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="hero-kicker">Global visa &amp; documentation services</p>
+          <h1><span class="line">Every voyage you imagine.</span> <span class="line">Every horizon within reach.</span></h1>
+          <p class="hero-intro">Explore destinations around the world with visa application assistance, documentation support and a range of services from our Dubai office.</p>
+          <div class="actions">
+            <a class="btn is-gold" href="#visas">Explore visa services</a>
+            <a class="btn is-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <!-- On phones the globe is drawn in this space. -->
+        <div class="globe-gap" aria-hidden="true"></div>
+      </div>
+      <ul class="quick wrap">
+        <li><strong>Global visa services</strong><span>Tourism, visits and business travel</span></li>
+        <li><strong>Document assistance</strong><span>Translation, attestation and more</span></li>
+        <li><strong>Dubai office</strong><span>Karama, United Arab Emirates</span></li>
+      </ul>
+      <div class="horizon" aria-hidden="true"></div>
+    </section>
+
+    <section class="visas" id="visas">
+      <div class="wrap visas-grid">
+        <div class="visas-intro">
+          <h2 class="reveal">Global visa services</h2>
+          <p class="lead reveal">Choose your destination to enquire about application assistance and documentation requirements.</p>
+        </div>
+
+        <div class="atlas" id="atlas" aria-hidden="true"><canvas></canvas><div class="tag"><b></b><span></span></div></div>
+
+        <div class="visas-list">
+          <div class="finder reveal">
+            <input type="search" id="search" aria-label="Search destinations" placeholder="Search destinations…">
+            <div class="chips" role="group" aria-label="Filter destinations">
+              <button class="chip" type="button" aria-pressed="true" data-region="All">All destinations</button>
+              <button class="chip" type="button" aria-pressed="false" data-region="Europe">Europe</button>
+              <button class="chip" type="button" aria-pressed="false" data-region="Asia">Asia</button>
+              <button class="chip" type="button" aria-pressed="false" data-region="Americas">Americas</button>
+              <button class="chip" type="button" aria-pressed="false" data-region="Oceania">Oceania</button>
+              <button class="chip" type="button" aria-pressed="false" data-region="Africa">Africa</button>
+            </div>
+          </div>
+
+          <!-- Rows are built by js/home-new.js from the destination list. -->
+          <div class="routes" id="destinations"></div>
+
+          <p class="more">Looking for another destination?            <a href="#contact">Contact our team.</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="services-head">
+        <h2 class="reveal">Our other services</h2>
+        <p class="lead reveal">Support for your personal, travel and business documentation needs.</p>
+      </div>
+      <!-- Panels pin below the header and stack as the page scrolls. -->
+      <div class="panels">
+        <article class="panel" style="--n:0">
+          <div class="panel-in">
+            <div class="panel-copy">
+              <h3>Translation</h3>
+              <p>Enquire about translation assistance for your documents.</p>
+              <button class="btn" type="button" data-service="Translation">Enquire about translation</button>
+            </div>
+            <div class="panel-art" aria-hidden="true">      <div class="art art-glyphs">
+        <span class="tile"><i lang="en">A</i><i lang="ar">ع</i><i lang="ml">അ</i></span>
+        <svg viewBox="0 0 160 120">
+                    <path class="wire" d="M0 60C50 60 50 18 80 18s30 42 80 42"/><path class="pulse" style="--i:0" pathLength="100" d="M0 60C50 60 50 18 80 18s30 42 80 42"/>
+                    <path class="wire" d="M0 60h160"/><path class="pulse" style="--i:1" pathLength="100" d="M0 60h160"/>
+                    <path class="wire" d="M0 60c50 0 50 42 80 42s30-42 80-42"/><path class="pulse" style="--i:2" pathLength="100" d="M0 60c50 0 50 42 80 42s30-42 80-42"/>
+                  </svg>
+        <span class="tile is-out"><i lang="ar">ض</i><i lang="ml">മ</i><i lang="en">G</i></span>
+      </div>
+    </div>
+          </div>
+        </article>
+        <article class="panel" style="--n:1">
+          <div class="panel-in">
+            <div class="panel-copy">
+              <h3>Attestation</h3>
+              <p>Assistance with document attestation requirements.</p>
+              <button class="btn" type="button" data-service="Attestation">Enquire about attestation</button>
+            </div>
+            <div class="panel-art" aria-hidden="true">      <!-- A guilloche rosette, the engraved pattern used on passports and seals. -->
+      <svg class="art art-seal" viewBox="-110 -110 220 220">
+        <g class="spin"><ellipse rx="104" ry="42" transform="rotate(0)"/><ellipse rx="104" ry="42" transform="rotate(10)"/><ellipse rx="104" ry="42" transform="rotate(20)"/><ellipse rx="104" ry="42" transform="rotate(30)"/><ellipse rx="104" ry="42" transform="rotate(40)"/><ellipse rx="104" ry="42" transform="rotate(50)"/><ellipse rx="104" ry="42" transform="rotate(60)"/><ellipse rx="104" ry="42" transform="rotate(70)"/><ellipse rx="104" ry="42" transform="rotate(80)"/><ellipse rx="104" ry="42" transform="rotate(90)"/><ellipse rx="104" ry="42" transform="rotate(100)"/><ellipse rx="104" ry="42" transform="rotate(110)"/><ellipse rx="104" ry="42" transform="rotate(120)"/><ellipse rx="104" ry="42" transform="rotate(130)"/><ellipse rx="104" ry="42" transform="rotate(140)"/><ellipse rx="104" ry="42" transform="rotate(150)"/><ellipse rx="104" ry="42" transform="rotate(160)"/><ellipse rx="104" ry="42" transform="rotate(170)"/></g>
+        <g class="spin is-back"><ellipse rx="64" ry="31" transform="rotate(0)"/><ellipse rx="64" ry="31" transform="rotate(15)"/><ellipse rx="64" ry="31" transform="rotate(30)"/><ellipse rx="64" ry="31" transform="rotate(45)"/><ellipse rx="64" ry="31" transform="rotate(60)"/><ellipse rx="64" ry="31" transform="rotate(75)"/><ellipse rx="64" ry="31" transform="rotate(90)"/><ellipse rx="64" ry="31" transform="rotate(105)"/><ellipse rx="64" ry="31" transform="rotate(120)"/><ellipse rx="64" ry="31" transform="rotate(135)"/><ellipse rx="64" ry="31" transform="rotate(150)"/><ellipse rx="64" ry="31" transform="rotate(165)"/></g>
+        <circle class="core" r="30"/>
+        <path class="tick" pathLength="100" d="M-12 1l8 9 17-19"/>
+      </svg>
+    </div>
+          </div>
+        </article>
+        <article class="panel" style="--n:2">
+          <div class="panel-in">
+            <div class="panel-copy">
+              <h3>UAE Govt. &amp; Visas Documentation</h3>
+              <p>Support with UAE government and visa-related documentation.</p>
+              <button class="btn" type="button" data-service="UAE Govt. &amp; Visas Documentation">Enquire about documentation</button>
+            </div>
+            <div class="panel-art" aria-hidden="true">      <svg class="art art-scan" viewBox="0 0 260 300">
+        <rect class="sheet is-under" x="58" y="20" width="176" height="244" rx="10"/>
+        <rect class="sheet" x="28" y="28" width="176" height="244" rx="10"/>
+        <circle class="stamp" cx="168" cy="236" r="20"/>
+                <path class="row" style="--i:0" pathLength="100" d="M54 62h70"/>
+                <path class="row" style="--i:1" pathLength="100" d="M54 92h118"/>
+                <path class="row" style="--i:2" pathLength="100" d="M54 118h96"/>
+                <path class="row" style="--i:3" pathLength="100" d="M54 144h118"/>
+                <path class="row" style="--i:4" pathLength="100" d="M54 170h104"/>
+                <path class="row" style="--i:5" pathLength="100" d="M54 196h64"/>
+                <path class="row" style="--i:6" pathLength="100" d="M54 226h52"/>
+                <rect class="glow" x="12" y="-14" width="208" height="42"/>
+        <path class="beam" d="M12 28h208"/>
+      </svg>
+    </div>
+          </div>
+        </article>
+        <article class="panel" style="--n:3">
+          <div class="panel-in">
+            <div class="panel-copy">
+              <h3>Business Setup</h3>
+              <p>Enquire about assistance with your business setup needs.</p>
+              <button class="btn" type="button" data-service="Business Setup">Enquire about business setup</button>
+            </div>
+            <div class="panel-art" aria-hidden="true">      <svg class="art art-towers" viewBox="0 0 440 300">
+                <g class="tower" style="--i:0">
+          <rect x="4" y="204" width="46" height="96" rx="3"/>
+                    <path class="lit" style="--n:0" d="M12 218h6v8h-6z"/>
+                    <path class="lit" style="--n:2" d="M24 236h6v8h-6z"/>
+                    <path class="lit" style="--n:4" d="M36 254h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:1">
+          <rect x="56" y="142" width="42" height="158" rx="3"/>
+                    <path class="lit" style="--n:8" d="M74 156h6v8h-6z"/>
+                    <path class="lit" style="--n:1" d="M84 174h6v8h-6z"/>
+                    <path class="lit" style="--n:3" d="M64 210h6v8h-6z"/>
+                    <path class="lit" style="--n:5" d="M74 228h6v8h-6z"/>
+                    <path class="lit" style="--n:7" d="M84 246h6v8h-6z"/>
+                    <path class="lit" style="--n:0" d="M64 282h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:2">
+          <rect x="104" y="182" width="40" height="118" rx="3"/>
+                    <path class="lit" style="--n:7" d="M130 196h6v8h-6z"/>
+                    <path class="lit" style="--n:0" d="M112 232h6v8h-6z"/>
+                    <path class="lit" style="--n:2" d="M121 250h6v8h-6z"/>
+                    <path class="lit" style="--n:4" d="M130 268h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:3">
+          <rect x="150" y="94" width="46" height="206" rx="3"/>
+                    <path class="lit" style="--n:6" d="M158 126h6v8h-6z"/>
+                    <path class="lit" style="--n:8" d="M170 144h6v8h-6z"/>
+                    <path class="lit" style="--n:1" d="M182 162h6v8h-6z"/>
+                    <path class="lit" style="--n:3" d="M158 198h6v8h-6z"/>
+                    <path class="lit" style="--n:5" d="M170 216h6v8h-6z"/>
+                    <path class="lit" style="--n:7" d="M182 234h6v8h-6z"/>
+                    <path class="lit" style="--n:0" d="M158 270h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:4">
+          <rect x="250" y="116" width="44" height="184" rx="3"/>
+                    <path class="lit" style="--n:3" d="M258 130h6v8h-6z"/>
+                    <path class="lit" style="--n:5" d="M269 148h6v8h-6z"/>
+                    <path class="lit" style="--n:7" d="M280 166h6v8h-6z"/>
+                    <path class="lit" style="--n:0" d="M258 202h6v8h-6z"/>
+                    <path class="lit" style="--n:2" d="M269 220h6v8h-6z"/>
+                    <path class="lit" style="--n:4" d="M280 238h6v8h-6z"/>
+                    <path class="lit" style="--n:6" d="M258 274h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:5">
+          <rect x="300" y="172" width="40" height="128" rx="3"/>
+                    <path class="lit" style="--n:2" d="M317 186h6v8h-6z"/>
+                    <path class="lit" style="--n:4" d="M326 204h6v8h-6z"/>
+                    <path class="lit" style="--n:6" d="M308 240h6v8h-6z"/>
+                    <path class="lit" style="--n:8" d="M317 258h6v8h-6z"/>
+                    <path class="lit" style="--n:1" d="M326 276h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:6">
+          <rect x="346" y="134" width="44" height="166" rx="3"/>
+                    <path class="lit" style="--n:1" d="M376 148h6v8h-6z"/>
+                    <path class="lit" style="--n:3" d="M354 184h6v8h-6z"/>
+                    <path class="lit" style="--n:5" d="M365 202h6v8h-6z"/>
+                    <path class="lit" style="--n:7" d="M376 220h6v8h-6z"/>
+                    <path class="lit" style="--n:0" d="M354 256h6v8h-6z"/>
+                    <path class="lit" style="--n:2" d="M365 274h6v8h-6z"/>
+                  </g>
+                <g class="tower" style="--i:7">
+          <rect x="396" y="196" width="40" height="104" rx="3"/>
+                    <path class="lit" style="--n:0" d="M404 228h6v8h-6z"/>
+                    <path class="lit" style="--n:2" d="M413 246h6v8h-6z"/>
+                    <path class="lit" style="--n:4" d="M422 264h6v8h-6z"/>
+                  </g>
+                <path class="spire tower" style="--i:8" d="M201 300V128h7V80h6V42l5-38 5 38v38h6v48h7v172z"/>
+      </svg>
+    </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- The photograph starts as an aircraft window and opens to full width. -->
+  <section class="about">
+    <span class="about-anchor" id="about"></span>
+    <div class="about-pin">
+      <div class="about-photo" aria-hidden="true"></div>
+      <div class="wrap about-copy">
+        <h2>Here for your next step.</h2>
+        <p>Based in Karama, Dubai, GODWIT GLOBAL provides global visa, translation, attestation, UAE government documentation and business setup services.</p>
+        <p>Whether you are travelling for a holiday, visiting loved ones or planning a business visit, contact our team to discuss the support you need.</p>
+        <a class="btn is-gold" href="#contact">Speak with our team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy reveal">
+        <h2>Let&#039;s plan your next journey.</h2>
+        <p class="lead">Tell us about your destination or service requirements and get in touch with our team.</p>
+        <dl>
+          <div>
+            <dt>Call us</dt>
+            <dd>
+              <a class="ltr" href="tel:+971505345538">+971 50 53 45 538</a><br>
+              <a class="ltr" href="tel:+971503611071">+971 50 36 11 071</a>
+            </dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:godwitglobaldc@gmail.com">godwitglobaldc@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Visit our office</dt>
+            <dd>Office M01-063, UWB – Hamsa BLDG<br>Karama, Dubai, UAE</dd>
+          </div>
+        </dl>
+      </div>
+
+      <form class="form reveal" id="enquiry">
+        <h3>Send an enquiry</h3>
+        <div class="form-row">
+          <label><span>Your name</span>
+            <input name="name" required autocomplete="name" placeholder="Full name">
+          </label>
+          <label><span>Email</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="Email address">
+          </label>
+        </div>
+        <div class="form-row">
+          <label><span>Service</span>
+            <select name="service" id="service" required>
+              <option value="">Choose a service</option>
+              <option>Global Visa Services</option>
+              <option>Translation</option>
+              <option>Attestation</option>
+              <option>UAE Govt. &amp; Visas Documentation</option>
+              <option>Business Setup</option>
+            </select>
+          </label>
+          <label><span>Destination (if applicable)</span>
+            <input name="destination" id="destination" placeholder="e.g. Canada">
+          </label>
+        </div>
+        <label><span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell us how we can help"></textarea>
+        </label>
+        <!-- Honeypot: hidden from people, tempting to bots. -->
+        <div class="hp" aria-hidden="true">
+          <label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <button class="btn is-navy" type="submit">Prepare email enquiry</button>
+        <p class="notice" id="notice" role="status"></p>
+        <small>Please do not include passport numbers, payment details or other sensitive information. This form opens an email draft in your email application.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="assets/logo-white.webp" alt="GODWIT GLOBAL" width="366" height="298">
+      <p>Visa, documentation and business setup support from our Dubai office.</p>
+    </div>
+    <nav aria-label="Footer navigation">
+      <h3>Quick links</h3>
+      <a href="#home">Home</a>
+      <a href="#visas">Global Visas</a>
+      <a href="#services">Other Services</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <div class="foot-services">
+      <h3>Our services</h3>
+      <a href="#services">Translation</a>
+      <a href="#services">Attestation</a>
+      <a href="#services">UAE Govt. &amp; Visas Documentation</a>
+      <a href="#services">Business Setup</a>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <a class="ltr" href="tel:+971505345538">+971 50 53 45 538</a>
+      <a class="ltr" href="tel:+971503611071">+971 50 36 11 071</a>
+      <a href="mailto:godwitglobaldc@gmail.com">godwitglobaldc@gmail.com</a>
+      <p>Office M01-063,<br>UWB – Hamsa BLDG<br>Karama, Dubai, UAE</p>
+    </div>
+  </div>
+  <div class="wrap foot-bar">
+    <p>© 2026 GODWIT GLOBAL. Visa decisions are made by the relevant authorities; approval is not guaranteed.</p>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+
+<script>window.__SITE__ = {"i18n":[["Skip to content","انتقل إلى المحتوى","مواد پر جائیں","ഉള്ളടക്കത്തിലേക്ക് പോകുക"],["Godwit Global home","الصفحة الرئيسية لغدوت جلوبال","گاڈوٹ گلوبل کا ہوم پیج","ഗോഡ്‌വിറ്റ് ഗ്ലോബൽ ഹോം"],["Toggle navigation","فتح أو إغلاق القائمة","مینو کھولیں یا بند کریں","മെനു തുറക്കുക അല്ലെങ്കിൽ അടയ്ക്കുക"],["Main navigation","القائمة الرئيسية","مرکزی مینو","പ്രധാന മെനു"],["Home","الرئيسية","ہوم","ഹോം"],["Global Visas","التأشيرات العالمية","عالمی ویزے","ആഗോള വിസകൾ"],["Other Services","الخدمات الأخرى","دیگر خدمات","മറ്റ് സേവനങ്ങൾ"],["About Us","من نحن","ہمارے بارے میں","ഞങ്ങളെക്കുറിച്ച്"],["Contact Us","اتصل بنا","ہم سے رابطہ کریں","ഞങ്ങളെ ബന്ധപ്പെടുക"],["Karama, Dubai, United Arab Emirates","الكرامة، دبي، الإمارات العربية المتحدة","کرامہ، دبئی، متحدہ عرب امارات","കരാമ, ദുബായ്, യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്"],["Global visa & documentation services","خدمات التأشيرات العالمية وتخليص المستندات","عالمی ویزا اور دستاویزی خدمات","ആഗോള വിസ, ഡോക്യുമെന്റേഷൻ സേവനങ്ങൾ"],["Every voyage you imagine.","كل رحلة تتخيلها.","ہر وہ سفر جس کا آپ تصور کریں۔","നിങ്ങളുടെ ഓരോ യാത്രയും."],["Every horizon within reach.","وكل أفق في متناول يدك.","ہر اُفق آپ کی پہنچ میں۔","ഓരോ ചക്രവാളവും അരികെ."],["Explore destinations around the world with visa application assistance, documentation support and a range of services from our Dubai office.","اكتشف وجهات حول العالم مع خدمات المساعدة في طلبات التأشيرات والمستندات ومجموعة من الخدمات من مكتبنا في دبي.","ہمارے دبئی دفتر سے ویزا درخواست، دستاویزات اور دیگر خدمات میں معاونت کے ساتھ دنیا بھر کی منزلیں دریافت کریں۔","ദുബായ് ഓഫീസിൽ നിന്നുള്ള വിസ അപേക്ഷാ സഹായവും ഡോക്യുമെന്റേഷൻ പിന്തുണയും വിവിധ സേവനങ്ങളുമായി ലോകമെമ്പാടുമുള്ള ലക്ഷ്യസ്ഥാനങ്ങൾ കണ്ടെത്തൂ."],["Explore visa services","استكشف خدمات التأشيرات","ویزا خدمات دیکھیں","വിസ സേവനങ്ങൾ അറിയുക"],["Get in touch","تواصل معنا","رابطہ کریں","ബന്ധപ്പെടുക"],["Global visa services","خدمات التأشيرات العالمية","عالمی ویزا خدمات","ആഗോള വിസ സേവനങ്ങൾ"],["Tourism, visits and business travel","السياحة والزيارات وسفر الأعمال","سیاحت، ملاقاتیں اور کاروباری سفر","വിനോദസഞ്ചാരം, സന്ദർശനം, ബിസിനസ് യാത്ര"],["Document assistance","المساعدة في المستندات","دستاویزات میں معاونت","രേഖകൾക്കുള്ള സഹായം"],["Translation, attestation and more","الترجمة والتصديقات والمزيد","ترجمہ، تصدیق اور مزید","വിവർത്തനം, അറ്റസ്റ്റേഷൻ എന്നിവയും മറ്റും"],["Dubai office","مكتب دبي","دبئی دفتر","ദുബായ് ഓഫീസ്"],["Karama, United Arab Emirates","الكرامة، الإمارات العربية المتحدة","کرامہ، متحدہ عرب امارات","കരാമ, യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്"],["Explore the world","اكتشف العالم","دنیا دریافت کریں","ലോകം കണ്ടെത്തൂ"],["Choose your destination to enquire about application assistance and documentation requirements.","اختر وجهتك للاستفسار عن المساعدة في تقديم الطلبات ومتطلبات المستندات.","درخواست میں معاونت اور مطلوبہ دستاویزات کے بارے میں جاننے کے لیے اپنی منزل منتخب کریں۔","അപേക്ഷാ സഹായവും ആവശ്യമായ രേഖകളും അറിയാൻ ലക്ഷ്യസ്ഥാനം തിരഞ്ഞെടുക്കുക."],["Filter destinations","تصفية الوجهات","منزلوں کو فلٹر کریں","ലക്ഷ്യസ്ഥാനങ്ങൾ ഫിൽട്ടർ ചെയ്യുക"],["Search destinations","ابحث عن الوجهات","منزلیں تلاش کریں","ലക്ഷ്യസ്ഥാനങ്ങൾ തിരയുക"],["Search destinations…","ابحث عن الوجهات…","منزلیں تلاش کریں…","ലക്ഷ്യസ്ഥാനങ്ങൾ തിരയുക…"],["Looking for another destination?","هل تبحث عن وجهة أخرى؟","کسی اور منزل کی تلاش ہے؟","മറ്റൊരു ലക്ഷ്യസ്ഥാനം തിരയുകയാണോ?"],["Contact our team.","تواصل مع فريقنا.","ہماری ٹیم سے رابطہ کریں۔","ഞങ്ങളുടെ ടീമുമായി ബന്ധപ്പെടുക."],["All destinations","جميع الوجهات","تمام منزلیں","എല്ലാ ലക്ഷ്യസ്ഥാനങ്ങളും"],["Europe","أوروبا","یورپ","യൂറോപ്പ്"],["Asia","آسيا","ایشیا","ഏഷ്യ"],["Americas","الأمريكتان","شمالی و جنوبی امریکہ","അമേരിക്കൻ ഭൂഖണ്ഡങ്ങൾ"],["Oceania","أوقيانوسيا","اوشینیا","ഓഷ്യാനിയ"],["Africa","أفريقيا","افریقہ","ആഫ്രിക്ക"],["Enquire now","استفسر الآن","ابھی دریافت کریں","ഇപ്പോൾ അന്വേഷിക്കുക"],["Visa application assistance","المساعدة في تقديم طلبات التأشيرات","ویزا درخواست میں معاونت","വിസ അപേക്ഷാ സഹായം"],["No matching destinations. Try another search or contact our team.","لا توجد وجهات مطابقة. جرّب بحثاً آخر أو تواصل مع فريقنا.","کوئی مماثل منزل نہیں ملی۔ دوبارہ تلاش کریں یا ہماری ٹیم سے رابطہ کریں۔","പൊരുത്തപ്പെടുന്ന ലക്ഷ്യസ്ഥാനങ്ങളില്ല. വീണ്ടും തിരയുക അല്ലെങ്കിൽ ഞങ്ങളുടെ ടീമുമായി ബന്ധപ്പെടുക."],["Beyond visas","ما بعد التأشيرات","ویزا کے علاوہ","വിസയ്ക്ക് പുറമെ"],["Our other services","خدماتنا الأخرى","ہماری دیگر خدمات","ഞങ്ങളുടെ മറ്റ് സേവനങ്ങൾ"],["Support for your personal, travel and business documentation needs.","دعم لاحتياجات مستنداتك الشخصية والسفر والأعمال.","ذاتی، سفری اور کاروباری دستاویزات کی ضروریات کے لیے معاونت۔","വ്യക്തിഗത, യാത്രാ, ബിസിനസ് രേഖകൾക്കുള്ള പിന്തുണ."],["Translation","الترجمة","ترجمہ","വിവർത്തനം"],["Enquire about translation assistance for your documents.","استفسر عن خدمات ترجمة مستنداتك.","اپنی دستاویزات کے ترجمے میں معاونت کے بارے میں دریافت کریں۔","നിങ്ങളുടെ രേഖകളുടെ വിവർത്തന സഹായത്തെക്കുറിച്ച് അന്വേഷിക്കുക."],["Enquire about translation","استفسر عن الترجمة","ترجمے کے بارے میں دریافت کریں","വിവർത്തനത്തെക്കുറിച്ച് അന്വേഷിക്കുക"],["Attestation","التصديقات","دستاویزات کی تصدیق","അറ്റസ്റ്റേഷൻ"],["Assistance with document attestation requirements.","المساعدة في متطلبات تصديق المستندات.","دستاویزات کی تصدیق کی ضروریات میں معاونت۔","രേഖകളുടെ അറ്റസ്റ്റേഷൻ ആവശ്യങ്ങൾക്കുള്ള സഹായം."],["Enquire about attestation","استفسر عن التصديقات","تصدیق کے بارے میں دریافت کریں","അറ്റസ്റ്റേഷൻ സംബന്ധിച്ച് അന്വേഷിക്കുക"],["UAE Govt. & Visas Documentation","المعاملات الحكومية ومستندات التأشيرات في الإمارات","متحدہ عرب امارات کی سرکاری اور ویزا دستاویزات","യുഎഇ സർക്കാർ, വിസ ഡോക്യുമെന്റേഷൻ"],["Support with UAE government and visa-related documentation.","دعم في إعداد المستندات الحكومية والمتعلقة بالتأشيرات في الإمارات.","متحدہ عرب امارات کی سرکاری اور ویزا سے متعلق دستاویزات میں معاونت۔","യുഎഇ സർക്കാർ, വിസ സംബന്ധമായ രേഖകൾക്കുള്ള പിന്തുണ."],["Enquire about documentation","استفسر عن المستندات","دستاویزات کے بارے میں دریافت کریں","രേഖകളെക്കുറിച്ച് അന്വേഷിക്കുക"],["Business Setup","تأسيس الشركات","کاروبار کا قیام","ബിസിനസ് സ്ഥാപനം"],["Enquire about assistance with your business setup needs.","استفسر عن المساعدة في تأسيس شركتك.","کاروبار قائم کرنے میں معاونت کے بارے میں دریافت کریں۔","ബിസിനസ് സ്ഥാപിക്കുന്നതിനുള്ള സഹായത്തെക്കുറിച്ച് അന്വേഷിക്കുക."],["Enquire about business setup","استفسر عن تأسيس الشركات","کاروبار کے قیام کے بارے میں دریافت کریں","ബിസിനസ് സ്ഥാപനം സംബന്ധിച്ച് അന്വേഷിക്കുക"],["About GODWIT GLOBAL","عن غدوت جلوبال","گاڈوٹ گلوبل کے بارے میں","ഗോഡ്‌വിറ്റ് ഗ്ലോബലിനെക്കുറിച്ച്"],["Here for your next step.","معك في خطوتك التالية.","آپ کے اگلے قدم میں آپ کے ساتھ۔","നിങ്ങളുടെ അടുത്ത ചുവടുവയ്പിനൊപ്പം."],["Based in Karama, Dubai, GODWIT GLOBAL provides global visa, translation, attestation, UAE government documentation and business setup services.","تتخذ غدوت جلوبال من الكرامة في دبي مقراً لها، وتقدم خدمات التأشيرات العالمية والترجمة والتصديقات والمعاملات الحكومية في الإمارات وتأسيس الشركات.","کرامہ، دبئی میں قائم گاڈوٹ گلوبل عالمی ویزا، ترجمہ، تصدیق، متحدہ عرب امارات کی سرکاری دستاویزات اور کاروبار کے قیام کی خدمات فراہم کرتا ہے۔","ദുബായിലെ കരാമ ആസ്ഥാനമായ ഗോഡ്‌വിറ്റ് ഗ്ലോബൽ ആഗോള വിസ, വിവർത്തനം, അറ്റസ്റ്റേഷൻ, യുഎഇ സർക്കാർ ഡോക്യുമെന്റേഷൻ, ബിസിനസ് സ്ഥാപിക്കൽ സേവനങ്ങൾ നൽകുന്നു."],["Whether you are travelling for a holiday, visiting loved ones or planning a business visit, contact our team to discuss the support you need.","سواء كنت تخطط لقضاء عطلة أو زيارة أحبائك أو القيام برحلة عمل، تواصل مع فريقنا لمناقشة الدعم الذي تحتاج إليه.","تعطیلات، عزیزوں سے ملاقات یا کاروباری سفر کی منصوبہ بندی کے لیے اپنی ضروریات پر بات کرنے کے لیے ہماری ٹیم سے رابطہ کریں۔","അവധിക്കാല യാത്രയായാലും പ്രിയപ്പെട്ടവരെ സന്ദർശിക്കാനായാലും ബിസിനസ് യാത്രയായാലും ആവശ്യമായ സഹായത്തിനായി ഞങ്ങളുടെ ടീമുമായി ബന്ധപ്പെടൂ."],["Speak with our team","تحدث مع فريقنا","ہماری ٹیم سے بات کریں","ഞങ്ങളുടെ ടീമുമായി സംസാരിക്കുക"],["Contact us","تواصل معنا","ہم سے رابطہ کریں","ഞങ്ങളെ ബന്ധപ്പെടുക"],["Let's plan your next journey.","لنخطط لرحلتك القادمة.","آئیے آپ کے اگلے سفر کی منصوبہ بندی کریں۔","നിങ്ങളുടെ അടുത്ത യാത്ര ആസൂത്രണം ചെയ്യാം."],["Tell us about your destination or service requirements and get in touch with our team.","أخبرنا عن وجهتك أو الخدمات التي تحتاج إليها وتواصل مع فريقنا.","ہمیں اپنی منزل یا مطلوبہ خدمات کے بارے میں بتائیں اور ہماری ٹیم سے رابطہ کریں۔","നിങ്ങളുടെ ലക്ഷ്യസ്ഥാനമോ സേവന ആവശ്യങ്ങളോ അറിയിച്ച് ഞങ്ങളുടെ ടീമുമായി ബന്ധപ്പെടുക."],["Visit our office","تفضل بزيارة مكتبنا","ہمارے دفتر تشریف لائیں","ഞങ്ങളുടെ ഓഫീസ് സന്ദർശിക്കുക"],["Office M01-063, UWB – Hamsa BLDG","مكتب M01-063، مبنى UWB – Hamsa","دفتر M01-063، UWB – حمسا بلڈنگ","ഓഫീസ് M01-063, UWB – Hamsa BLDG"],["Karama, Dubai, UAE","الكرامة، دبي، الإمارات","کرامہ، دبئی، یو اے ای","കരാമ, ദുബായ്, യുഎഇ"],["Call us","اتصل بنا","ہمیں فون کریں","ഞങ്ങളെ വിളിക്കുക"],["Email","البريد الإلكتروني","ای میل","ഇമെയിൽ"],["Send an enquiry","أرسل استفساراً","استفسار بھیجیں","അന്വേഷണം അയയ്ക്കുക"],["Your name","اسمك","آپ کا نام","നിങ്ങളുടെ പേര്"],["Full name","الاسم الكامل","پورا نام","മുഴുവൻ പേര്"],["Email address","عنوان البريد الإلكتروني","ای میل پتہ","ഇമെയിൽ വിലാസം"],["Service","الخدمة","خدمت","സേവനം"],["Choose a service","اختر خدمة","خدمت منتخب کریں","സേവനം തിരഞ്ഞെടുക്കുക"],["Global Visa Services","خدمات التأشيرات العالمية","عالمی ویزا خدمات","ആഗോള വിസ സേവനങ്ങൾ"],["Destination (if applicable)","الوجهة (إن وجدت)","منزل (اگر قابل اطلاق ہو)","ലക്ഷ്യസ്ഥാനം (ബാധകമെങ്കിൽ)"],["e.g. Canada","مثلاً: كندا","مثلاً کینیڈا","ഉദാ. കാനഡ"],["Message","الرسالة","پیغام","സന്ദേശം"],["Tell us how we can help","أخبرنا كيف يمكننا مساعدتك","بتائیں ہم آپ کی کیسے مدد کر سکتے ہیں","എങ്ങനെ സഹായിക്കാമെന്ന് അറിയിക്കുക"],["Please do not include passport numbers, payment details or other sensitive information. This form opens an email draft in your email application.","يرجى عدم إدراج أرقام جوازات السفر أو تفاصيل الدفع أو أي معلومات حساسة أخرى. يفتح هذا النموذج مسودة رسالة في تطبيق بريدك الإلكتروني.","براہ کرم پاسپورٹ نمبر، ادائیگی کی تفصیلات یا دیگر حساس معلومات شامل نہ کریں۔ یہ فارم آپ کی ای میل ایپ میں مسودہ کھولتا ہے۔","പാസ്‌പോർട്ട് നമ്പർ, പേയ്‌മെന്റ് വിവരങ്ങൾ, മറ്റ് സ്വകാര്യ വിവരങ്ങൾ എന്നിവ നൽകരുത്. ഈ ഫോം നിങ്ങളുടെ ഇമെയിൽ ആപ്പിൽ ഒരു ഡ്രാഫ്റ്റ് തുറക്കും."],["Prepare email enquiry","إعداد الاستفسار عبر البريد الإلكتروني","ای میل استفسار تیار کریں","ഇമെയിൽ അന്വേഷണം തയ്യാറാക്കുക"],["Your email draft is ready to open. Please send it from your email app.","مسودة البريد الإلكتروني جاهزة للفتح. يرجى إرسالها من تطبيق بريدك الإلكتروني.","آپ کی ای میل کا مسودہ کھلنے کے لیے تیار ہے۔ اسے اپنی ای میل ایپ سے بھیجیں۔","ഇമെയിൽ ഡ്രാഫ്റ്റ് തുറക്കാൻ തയ്യാറാണ്. നിങ്ങളുടെ ഇമെയിൽ ആപ്പിൽ നിന്ന് അയയ്ക്കുക."],["Visa, documentation and business setup support from our Dubai office.","دعم التأشيرات والمستندات وتأسيس الأعمال من مكتبنا في دبي.","ہمارے دبئی دفتر سے ویزا، دستاویزات اور بزنس سیٹ اپ میں معاونت۔","ദുബായ് ഓഫീസിൽ നിന്ന് വിസ, ഡോക്യുമെന്റേഷൻ, ബിസിനസ് സെറ്റപ്പ് പിന്തുണ."],["Quick links","روابط سريعة","فوری لنکس","ദ്രുത ലിങ്കുകൾ"],["Our services","خدماتنا","ہماری خدمات","ഞങ്ങളുടെ സേവനങ്ങൾ"],["Office M01-063,","مكتب M01-063،","دفتر M01-063،","ഓഫീസ് M01-063,"],["UWB – Hamsa BLDG","مبنى UWB – Hamsa","UWB – حمسا بلڈنگ","UWB – Hamsa BLDG"],["Footer navigation","Footer navigation","Footer navigation","Footer navigation"],["Back to top","العودة إلى الأعلى","اوپر واپس جائیں","മുകളിലേക്ക് മടങ്ങുക"],["Schengen","شنغن","شینگن","ഷെങ്കൻ"],["Tourist and business visit assistance","المساعدة في التأشيرات السياحية وزيارات الأعمال","سیاحتی اور کاروباری دوروں میں معاونت","ടൂറിസ്റ്റ്, ബിസിനസ് സന്ദർശന സഹായം"],["United Kingdom","United Kingdom","United Kingdom","United Kingdom"],["United States","United States","United States","United States"],["Application, appointment & documentation","تقديم الطلب وحجز الموعد والمستندات","درخواست، اپائنٹمنٹ اور دستاویزات","അപേക്ഷ, അപ്പോയിന്റ്‌മെന്റ്, രേഖകൾ"],["Canada","Canada","Canada","Canada"],["Tourist, family & friends or business visit","السياحة وزيارة الأهل والأصدقاء أو زيارة الأعمال","سیاحت، اہل خانہ و دوستوں سے ملاقات یا کاروباری دورہ","ടൂറിസ്റ്റ്, കുടുംബവും സുഹൃത്തുക്കളും സന്ദർശിക്കൽ, ബിസിനസ് സന്ദർശനം"],["Australia","Australia","Australia","Australia"],["Brazil","Brazil","Brazil","Brazil"],["Russia","Russia","Russia","Russia"],["India","India","India","India"],["Tourist, business and medical e-Visa","التأشيرات الإلكترونية للسياحة والأعمال والعلاج","سیاحتی، کاروباری اور طبی ای ویزا","ടൂറിസ്റ്റ്, ബിസിനസ്, മെഡിക്കൽ ഇ-വിസ"],["China","China","China","China"],["Thailand","Thailand","Thailand","Thailand"],["Singapore","Singapore","Singapore","Singapore"],["Malaysia","Malaysia","Malaysia","Malaysia"],["Türkiye","Türkiye","Türkiye","Türkiye"],["Oman","Oman","Oman","Oman"],["Saudi Arabia","Saudi Arabia","Saudi Arabia","Saudi Arabia"],["Qatar","Qatar","Qatar","Qatar"],["Bahrain","Bahrain","Bahrain","Bahrain"],["Kuwait","Kuwait","Kuwait","Kuwait"],["Morocco","Morocco","Morocco","Morocco"],["Azerbaijan","Azerbaijan","Azerbaijan","Azerbaijan"],["Kenya","Kenya","Kenya","Kenya"],["Ghana","Ghana","Ghana","Ghana"],["Cambodia","Cambodia","Cambodia","Cambodia"],["South Korea","South Korea","South Korea","South Korea"],["Nigeria","Nigeria","Nigeria","Nigeria"],["Tanzania","Tanzania","Tanzania","Tanzania"],["Dubai","دبي","دبئی","ദുബായ്"],["km","كم","کلومیٹر","കി.മീ."]],"places":[["🇪🇺","Schengen","Europe","Tourist and business visit assistance"],["🇬🇧","United Kingdom","Europe","Visa application assistance"],["🇺🇸","United States","Americas","Application, appointment & documentation"],["🇨🇦","Canada","Americas","Tourist, family & friends or business visit"],["🇦🇺","Australia","Oceania","Visa application assistance"],["🇧🇷","Brazil","Americas","Visa application assistance"],["🇷🇺","Russia","Europe","Visa application assistance"],["🇮🇳","India","Asia","Tourist, business and medical e-Visa"],["🇨🇳","China","Asia","Visa application assistance"],["🇹🇭","Thailand","Asia","Visa application assistance"],["🇸🇬","Singapore","Asia","Visa application assistance"],["🇲🇾","Malaysia","Asia","Visa application assistance"],["🇹🇷","Türkiye","Asia","Visa application assistance"],["🇴🇲","Oman","Asia","Visa application assistance"],["🇸🇦","Saudi Arabia","Asia","Visa application assistance"],["🇶🇦","Qatar","Asia","Visa application assistance"],["🇧🇭","Bahrain","Asia","Visa application assistance"],["🇰🇼","Kuwait","Asia","Visa application assistance"],["🇲🇦","Morocco","Africa","Visa application assistance"],["🇦🇿","Azerbaijan","Asia","Visa application assistance"],["🇰🇪","Kenya","Africa","Visa application assistance"],["🇬🇭","Ghana","Africa","Visa application assistance"],["🇰🇭","Cambodia","Asia","Visa application assistance"],["🇰🇷","South Korea","Asia","Visa application assistance"],["🇳🇬","Nigeria","Africa","Visa application assistance"],["🇹🇿","Tanzania","Africa","Visa application assistance"]],"countryCodes":["","GB","US","CA","AU","BR","RU","IN","CN","TH","SG","MY","TR","OM","SA","QA","BH","KW","MA","AZ","KE","GH","KH","KR","NG","TZ"],"email":"godwitglobaldc@gmail.com"};</script>
+<script src="js/languages.js?v=1798642997"></script>
+<script src="js/smooth-scroll.js?v=1798646768"></script>
+<script src="js/earth.js?v=1798647229"></script>
+<script src="js/globe.js?v=1798647229"></script>
+<script src="js/home-new.js?v=1798647229"></script>
+</body>
+</html>
